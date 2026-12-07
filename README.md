@@ -135,23 +135,6 @@ My flagship platform: a high-performance portfolio and a **suite of 50+ free onl
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Waqar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=waqarlab&show_icons=true&theme=radical&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=waqarlab&layout=compact&theme=radical&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=waqarlab&theme=radical&hide_border=true)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=waqarlab&theme=red&hide_border=true&bg_color=0d1117&color=e6352b&line=e6352b&point=ffffff)
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=waqarlab&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
-</div>
-
----
-
 ## 🔄 How I Work
 
 | Step | Phase | What Happens |
@@ -196,3 +179,4 @@ My flagship platform: a high-performance portfolio and a **suite of 50+ free onl
 *© 2026 Waqar Bin Abrar · [waqar.pk](https://waqar.pk)*
 
 </div>
+![Uploading banner.png…]()
