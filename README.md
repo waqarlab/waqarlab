@@ -12,7 +12,7 @@
 
 Hi, I'm **Waqar Bin Abrar** — a **Full-Stack Developer** and **MERN Stack Architect** from **Faisalabad, Punjab, Pakistan**. I've been building high-speed, secure and scalable web applications since **early 2024**, turning ideas into production-ready digital products for clients worldwide.
 
-I craft **high-performance digital experiences** — modern interactive interfaces, robust cloud APIs, and clean architecture that scores **100% optimized** on performance.
+I craft **high-performance digital experiences** — modern interactive interfaces, robust cloud APIs, and clean architecture.
 
 ```javascript
 const developer = {
@@ -28,12 +28,11 @@ const developer = {
 export default developer;
 ```
 
-- 🔭 Currently building **[waqar.pk](https://waqar.pk)** — my portfolio & a suite of **50+ free online tools**
+- 🔭 Currently building **[waqar.pk](https://waqar.pk)** — my portfolio & online tools platform
 - 🌱 Focused on **MERN Stack, Next.js, AI Automation & Cloud Architecture**
-- 💼 Open to **freelance projects, collaborations & full-time opportunities**
+- 💼 Open to **collaborations & full-time opportunities**
 - ⚡ Quick tasks delivered in **3–5 business days** · full platforms in **1–3 weeks**
-- 🌍 Working remotely with clients worldwide — **GitHub, Zoom, Google Meet, Slack & Trello**
-- 📫 Reach me at **[contact@waqar.pk](mailto:contact@waqar.pk)** or **WhatsApp [+92 302 4402333](https://wa.me/923024402333)**
+- 🌍 Working remotely — **GitHub, Zoom, Google Meet, Slack & Trello**
 
 ---
 
@@ -109,7 +108,7 @@ export default developer;
 
 ### [waqar.pk](https://waqar.pk) — Portfolio & 50+ Free Online Tools
 
-My flagship platform: a high-performance portfolio and a **suite of 50+ free online utilities** — fast, private, client-side & cloud-accelerated, built for developers, designers and creators worldwide.
+My flagship platform: a modern portfolio and a **suite of free online utilities** — fast, private, client-side & cloud-accelerated, built for developers, designers and creators worldwide.
 
 **🔧 Developer Tools:** SnapShare (P2P file/text/code sharing) · Temp Mail · DNS / SSL Lookup · IP & GEO Tools · HTTP API Tester · URL Redirect Tracker · SEO Meta Analyzer · Speed Test · JSON Formatter · Regex Tester · Base64 / URL Encoder · CSV ↔ JSON Converter · Text Diff Checker
 
@@ -132,7 +131,7 @@ My flagship platform: a high-performance portfolio and a **suite of 50+ free onl
 | Step | Phase | What Happens |
 |---|---|---|
 | 01 | **Discovery** | Understanding your vision, goals & doing in-depth research to architect the optimal strategy |
-| 02 | **Design** | Database schemas, API contracts & pixel-perfect responsive UI wireframes |
+| 02 | **Design** | Database schemas, API contracts & responsive UI wireframes |
 | 03 | **Development** | Clean, modular, scalable code — MERN Stack, modern React & robust backend services |
 | 04 | **Testing** | Cross-device testing, security audits, load benchmarks & responsiveness validation |
 | 05 | **Deployment** | Production release on AWS / Oracle / Vercel / Render with CI/CD & zero downtime |
@@ -152,7 +151,7 @@ My flagship platform: a high-performance portfolio and a **suite of 50+ free onl
 [![Phone](https://img.shields.io/badge/📞_%2B92_302_4402333-Call_Me-0d1117?style=for-the-badge)](tel:+923024402333)
 [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/waqaremadina1)
 
-📍 **Faisalabad, Punjab 38000, Pakistan** · ⏰ Usually replies within a couple of hours
+⏰ Usually replies within a couple of hours
 
 </div>
 
