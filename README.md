@@ -4,13 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E6352B&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Architect;Next.js+%26+React+Specialist;Cloud+%26+DevOps+Engineer;AI+Automation+Enthusiast)](https://git.io/typing-svg)
 
-[![Website](https://img.shields.io/badge/Website-waqar.pk-e6352b?style=flat-square&logo=google-chrome&logoColor=white)](https://waqar.pk)
-[![Email](https://img.shields.io/badge/Email-contact%40waqar.pk-0d1117?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@waqar.pk)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B92%20302%204402333-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/923024402333)
-[![Location](https://img.shields.io/badge/Location-Faisalabad%2C%20Pakistan-0d1117?style=flat-square&logo=googlemaps&logoColor=white)](https://waqar.pk)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-waqaremadina1-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waqaremadina1)
-[![Available](https://img.shields.io/badge/Available-For%20Projects%20%26%20Freelance-brightgreen?style=flat-square)](mailto:contact@waqar.pk)
-
 </div>
 
 ---
@@ -172,7 +165,5 @@ My flagship platform: a high-performance portfolio and a **suite of 50+ free onl
 *From concept to launch — I guide you through specs, prototypes, architecture & a market-ready build.*
 
 **⭐ If you like my work, star my repositories — it keeps me building!**
-
-*© 2026 Waqar Bin Abrar · [waqar.pk](https://waqar.pk)*
 
 </div>
