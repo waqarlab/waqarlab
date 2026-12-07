@@ -28,8 +28,9 @@ const developer = {
 export default developer;
 ```
 
-- 🔭 Currently building **[waqar.pk](https://waqar.pk)** — my portfolio & online tools platform
+- 🔭 Currently building **[waqar.pk](https://waqar.pk)** — my portfolio & online tools platform · **45+ digital assets**
 - 🌱 Focused on **MERN Stack, Next.js, AI Automation & Cloud Architecture**
+- 📈 SEO-first development — Google Core Web Vitals, semantic code, dynamic SEO metadata & Open Graph tags
 - 💼 Open to **collaborations & full-time opportunities**
 - ⚡ Quick tasks delivered in **3–5 business days** · full platforms in **1–3 weeks**
 - 🌍 Working remotely — **GitHub, Zoom, Google Meet, Slack & Trello**
