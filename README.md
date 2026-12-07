@@ -4,7 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E6352B&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Architect;Next.js+%26+React+Specialist;Cloud+%26+DevOps+Engineer;AI+Automation+Enthusiast)](https://git.io/typing-svg)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=waqarlab&label=Profile%20views&color=e6352b&style=flat-square)](https://github.com/waqarlab)
 [![Website](https://img.shields.io/badge/Website-waqar.pk-e6352b?style=flat-square&logo=google-chrome&logoColor=white)](https://waqar.pk)
 [![Email](https://img.shields.io/badge/Email-contact%40waqar.pk-0d1117?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@waqar.pk)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B92%20302%204402333-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/923024402333)
@@ -174,9 +173,6 @@ My flagship platform: a high-performance portfolio and a **suite of 50+ free onl
 
 **⭐ If you like my work, star my repositories — it keeps me building!**
 
-![Profile Views](https://komarev.com/ghpvc/?username=waqarlab&label=Profile%20views&color=e6352b&style=flat-square)
-
 *© 2026 Waqar Bin Abrar · [waqar.pk](https://waqar.pk)*
 
 </div>
-![Uploading banner.png…]()
