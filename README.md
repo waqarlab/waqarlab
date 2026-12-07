@@ -164,6 +164,4 @@ My flagship platform: a modern portfolio and a **suite of free online utilities*
 
 *From concept to launch — I guide you through specs, prototypes, architecture & a market-ready build.*
 
-**⭐ If you like my work, star my repositories — it keeps me building!**
-
 </div>
